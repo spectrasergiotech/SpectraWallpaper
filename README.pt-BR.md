@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Spectra Wallpaper" width="128" />
+<img src="banner_br.png" alt="Spectra Wallpaper" width="100%" />
 
 # Spectra Wallpaper
 
