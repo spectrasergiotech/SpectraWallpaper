@@ -10,7 +10,7 @@ Papéis de parede animados para o Windows 11: vídeo, efeitos, profundidade 3D e
 
 [![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?logo=windows11&logoColor=white)](#-requisitos)
 [![Rust](https://img.shields.io/badge/Feito%20em-Rust-CE422B?logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1.0-8E8AEA)](#)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1.1-8E8AEA)](#)
 [![Offline](https://img.shields.io/badge/funciona-offline-2FBF9B)](#-privacidade)
 [![Licença](https://img.shields.io/badge/licen%C3%A7a-freeware-F2B84B)](LICENSE.txt)
 
@@ -104,7 +104,7 @@ Estilos prontos (Neon Clássico, Cyberpunk, Fogo Líquido, Oceano, Aurora, Fuma�
 
 ## 📥 Instalação
 
-1. Baixe o `SpectraWallpaper_Setup_1.1.0.exe` na página de [**Releases**](../../releases).
+1. Baixe o `SpectraWallpaper_Setup_1.1.1.exe` na página de [**Releases**](../../releases).
 2. Execute. A instalação é só para o seu usuário e não pede administrador.
 3. Abra a **Biblioteca**, clique em **Adicionar exemplos** e aplique um pack no seu monitor.
 
