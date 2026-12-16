@@ -10,7 +10,7 @@ Animated wallpapers for Windows 11: video, effects, 3D depth and interactive flu
 
 [![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?logo=windows11&logoColor=white)](#-requirements)
 [![Rust](https://img.shields.io/badge/Made%20with-Rust-CE422B?logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Version](https://img.shields.io/badge/version-1.1.0-8E8AEA)](#)
+[![Version](https://img.shields.io/badge/version-1.1.1-8E8AEA)](#)
 [![Offline](https://img.shields.io/badge/works-offline-2FBF9B)](#-privacy)
 [![License](https://img.shields.io/badge/license-freeware-F2B84B)](LICENSE.txt)
 
@@ -104,7 +104,7 @@ Ready-made styles (Classic Neon, Cyberpunk, Liquid Fire, Ocean, Aurora, Subtle S
 
 ## 📥 Installation
 
-1. Download `SpectraWallpaper_Setup_1.1.0.exe` from the [**Releases**](../../releases) page.
+1. Download `SpectraWallpaper_Setup_1.1.1.exe` from the [**Releases**](../../releases) page.
 2. Run it. It installs for your user only and does not need administrator rights.
 3. Open the **Library**, click **Add examples** and apply a pack to your monitor.
 
