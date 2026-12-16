@@ -10,7 +10,7 @@ Animated wallpapers for Windows 11: video, effects, 3D depth and interactive flu
 
 [![Windows 11](https://img.shields.io/badge/Windows-11-0078D4?logo=windows11&logoColor=white)](#-requirements)
 [![Rust](https://img.shields.io/badge/Made%20with-Rust-CE422B?logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Version](https://img.shields.io/badge/version-1.0.0-8E8AEA)](#)
+[![Version](https://img.shields.io/badge/version-1.1.0-8E8AEA)](#)
 [![Offline](https://img.shields.io/badge/works-offline-2FBF9B)](#-privacy)
 [![License](https://img.shields.io/badge/license-freeware-F2B84B)](LICENSE.txt)
 
@@ -24,10 +24,12 @@ Animated wallpapers for Windows 11: video, effects, 3D depth and interactive flu
 
 - 🎞️ **Video and image wallpapers**, with a different one on each monitor.
 - 🧩 **Creator** with up to **12 stackable effect layers** and optional audio.
-- 🧊 **3D Creation**: turns any image into a depth wallpaper that follows your mouse (local AI).
+- 🎶 **Effects that react to music**: rain, aurora, stars, neon, lightning on the beat, beat pulse and more, using bass, mids, treble and beat detection.
+- 🧊 **3D Creation**: turns any image into a depth wallpaper that follows your mouse (local AI). Many effects use that depth too: fog, layered rain and snow, cinematic focus and more.
 - 🌊 **2D Fluids**: real-time Navier-Stokes fluid simulation on the GPU that reacts to your mouse.
 - 📚 **Library** with live previews, favorites, search and shareable `.swpack` files.
 - 🎲 **Random** and 🌗 **Adaptive** modes: the wallpaper changes by itself, by draw or by day/night.
+- 🔔 **New version notice**: the app checks GitHub at most once a day and only notifies you (can be turned off).
 - 🔋 **Smart economy**: pauses for games, fullscreen windows, locked screen and (optionally) battery.
 - 🪟 **Windows 11 integration**: light/dark mode and accent color from inside the app.
 - 🔒 **Private**: works offline and sends no data.
@@ -44,31 +46,43 @@ Animated wallpapers for Windows 11: video, effects, 3D depth and interactive flu
 ## 📚 Features
 
 ### Library
-Thumbnails, **animated hover preview** (with the real effects), favorites, search by name or author, filters and sorting. One-click **Apply to** each monitor, plus Edit, Duplicate, Rename, Export and Delete. Batch selection, import of `.swpack` files, `.zip` packs and folders (with validation), and example packs to start with.
+Thumbnails, **animated hover preview** (with the real effects), favorites, search by name or author, filters (favorites, type, effect and **author**) and sorting. One-click **Apply to** each monitor, plus Edit, Duplicate, Rename, Export and Delete. Batch selection, import of `.swpack` files, `.zip` packs and folders (with validation), and example packs to start with.
 
 ### Creator
 Drop a video or image, set the **fit** (Fill, Fit, Stretch, Center, Tile) and FPS, add **audio** (a file or the video's own sound) and stack effect layers. Use **Test on monitor** to see everything live on the real desktop without saving, then **Save pack**. Your work is kept as an automatic draft.
 
-### Effects (18)
+### Effects (28)
 
 | Group | Effects |
 |---|---|
-| **Color & light** | Color correction · Vignette · Glow (bloom) · Light rays |
-| **Weather & particles** | Rain · Snow · Fog · Dust · Fireflies · Embers |
-| **Distortion & motion** | Water ripple · Heat haze · Mouse parallax · Drive forward (retro road) |
-| **Info & audio** | Clock (4 styles) · Date · Audio visualizer (EQ, 11 styles) |
+| **Color & light** | Color correction · Vignette · Glow (bloom) · Light rays · Pulsing neon |
+| **Weather, rain & particles** | Rain · Snow · Fog · Dust · Fireflies · Embers · Raindrops on glass · Falling petals · Falling leaves · Autumn leaves |
+| **Sky & storm** | Starry sky and shooting stars · Northern lights · Lightning and flashes |
+| **Distortion, focus & motion** | Water ripple · Heat haze · Mouse parallax · Cinematic focus (3D) · Drive forward (retro road) |
+| **Music** | Audio visualizer (EQ, 11 styles) · Beat pulse |
+| **Clock & date** | Clock (4 styles) · Date |
 | **Interactive** | 2D Fluid |
 
 Every effect has live sliders, can be reordered, toggled on/off and combined.
 
+#### Music reaction
+The app splits the sound playing on your PC into **bass, mids, treble and overall level** and detects the **beat**. The Color, Starry sky, Northern lights, Rain, Snow, Fog, Petals, Leaves and Raindrops effects get a **Music reaction (%)** control, which starts at 0 and leaves the effect exactly as before. **Pulsing neon** can also pulse to the music (it starts at 70% reaction). Two effects go further:
+- **Beat pulse**: on every beat the image zooms, shakes and splits its colors (chromatic aberration). It works on images and videos and, on 3D packs, the camera "moves forward" and what is near moves more than the background.
+- **Lightning on the beat**: the bolt strikes when the kick drum hits. With no music playing, the random lightning comes back.
+
+Audio capture only turns on when an effect needs it, and with no sound everything goes back to normal.
+
+#### Effects that use depth (3D packs)
+On packs made in 3D Creation, **fog** is dense in the distance and light up close, **rain, snow, leaves, petals, stars, aurora and lightning** pass in layers (the far layer behind objects and the near one in front), and **Cinematic focus** blurs the image by distance, like a movie lens.
+
 ### 3D Creation
-A depth map is estimated locally with **Depth Anything V2 Small** (ONNX Runtime), then used for a parallax effect. Three controls: **3D strength**, **edge margin** (less ghosting) and **focus** (the plane that stays still). Test it live on your wallpaper before saving.
+A depth map is estimated locally with **Depth Anything V2 Small** (ONNX Runtime), then used for a parallax effect. Three controls: **3D strength**, **edge margin** (less ghosting) and **focus** (the plane that stays still). Test it live on your wallpaper before saving. The depth map is kept in the pack and also serves the depth-aware effects (see above).
 
 ### 2D Fluids
 Ready-made styles (Classic Neon, Cyberpunk, Liquid Fire, Ocean, Aurora, Subtle Smoke), 7 color palettes, liquid 3D shading, bloom, full control over the physics (dissipation, vorticity, pressure, grid quality) and mouse interaction with automatic splats when idle.
 
 ### Random & Adaptive
-- **Random**: random wallpaper (all packs or favorites, one per monitor) and random effect; changes at Windows startup or every N minutes/hours.
+- **Random**: random wallpaper (all packs or favorites, one per monitor) and random effect (drawn from 17 effects); changes at Windows startup or every N minutes/hours.
 - **Adaptive**: light wallpapers by day and dark ones by night, using **fixed times**, **sunrise/sunset** (computed offline from your coordinates) or by **following the Windows theme**. It can also switch the Windows light/dark theme, and it restores everything when turned off.
 
 ### Performance & comfort
@@ -79,17 +93,18 @@ Ready-made styles (Classic Neon, Cyberpunk, Liquid Fire, Ocean, Aurora, Subtle S
 - Tray icon with a per-monitor pack menu, plus Pause.
 - Portuguese (Brazil) and English interface, customizable themes (solid and gradient) and saved color presets.
 - Library backup and restore (`.swlib`).
+- **New version notice** in **About > Updates**, with an option to check when the app opens (at most once a day).
 
 ## 🖥️ Requirements
 
 - Windows 11 (64-bit)
 - A DirectX 11 capable GPU
 - Videos: **MP4 H.264** is the safest format (m4v, mov, wmv and webm also work)
-- Internet **only once**, when you first use 3D Creation (about 165 MB)
+- Internet **only the first time** you use 3D Creation (about 165 MB) and, if you leave it on, for the optional new-version check (a quick GitHub query, at most once a day)
 
 ## 📥 Installation
 
-1. Download `SpectraWallpaper_Setup_1.0.0.exe` from the [**Releases**](../../releases) page.
+1. Download `SpectraWallpaper_Setup_1.1.0.exe` from the [**Releases**](../../releases) page.
 2. Run it. It installs for your user only and does not need administrator rights.
 3. Open the **Library**, click **Add examples** and apply a pack to your monitor.
 
@@ -104,7 +119,7 @@ The app lives in the **system tray**. Closing the settings window does not close
 
 Want depth instead? Open **3D Creation**, drop an image and move the mouse over the preview.
 
-A full step-by-step guide is available in the [**User Manual**](manual/Manual_Spectra_Wallpaper_EN.pdf).
+A full step-by-step guide is available in the [**User Manual**](Manual_Spectra_Wallpaper_EN.pdf).
 
 <!--
 ## 🖼️ Screenshots
@@ -151,14 +166,18 @@ The output is `dist\SpectraWallpaper_Setup_<version>.exe`.
 | `src/gfx.rs`, `src/efeitos.rs` | Direct3D 11 renderer, shaders and the effect-layer engine |
 | `src/pack.rs`, `src/thumb.rs` | Packs, import/export (`.swpack`), thumbnails |
 | `src/criar3d.rs`, `src/baixar.rs`, `src/sha256.rs` | 3D Creation, safe downloads and SHA-256 verification |
-| `src/video.rs`, `src/audio.rs`, `src/espectro.rs` | Video decoding, audio and the EQ visualizer |
+| `src/atualizar.rs` | New-version notice (public GitHub query) |
+| `src/video.rs`, `src/audio.rs`, `src/espectro.rs` | Video decoding, audio, the EQ visualizer and the beat detector |
 | `src/economia.rs`, `src/aleatorio.rs`, `src/adaptativo.rs` | Pausing, random mode and adaptive mode |
 
 Your data lives in `%APPDATA%\SpectraWallpaper\` (`config.ini`, `log.txt`, `packs\`).
 
 ## 🔒 Privacy
 
-Spectra Wallpaper works offline and does not send your data anywhere. The only network access is the **one-time download** the first time you use 3D Creation: ONNX Runtime (Microsoft, MIT) and the Depth Anything V2 Small model (Apache 2.0), from pinned links and verified by **SHA-256** before use. ONNX Runtime telemetry is turned off.
+Spectra Wallpaper works offline and does not send your data anywhere. There are only two kinds of network access:
+
+- The **one-time download** the first time you use 3D Creation: ONNX Runtime (Microsoft, MIT) and the Depth Anything V2 Small model (Apache 2.0), from pinned links and verified by **SHA-256** before use. ONNX Runtime telemetry is turned off.
+- A **public GitHub query** to tell you when a new version exists, at most once a day. It sends none of your data, the app only notifies you (it never downloads or installs anything by itself) and it can be turned off in **About > Updates**.
 
 ## 🧰 Troubleshooting
 
